@@ -1,0 +1,24 @@
+{
+  "name": "urlcv/interview-scorecard-template",
+  "description": "Interactive interview scorecard template creator for recruiters and hiring managers.",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "URLCV\\InterviewScorecardTemplate\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "URLCV\\InterviewScorecardTemplate\\Laravel\\InterviewScorecardTemplateServiceProvider"
+      ]
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
+
